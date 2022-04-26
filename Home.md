@@ -36,7 +36,11 @@ sns.heatmap(corrM)
 #We can see in the heat map pictured that there exist the strongest (albeit likely highly inter correlated and spurious) correlations between 
 the price and the distance to the central business district (CBD_DIST) Floor Area, Bathrooms, and the rankings of the nearest school district. 
 
-#The Wiki's second page includes plots of the KDE estimators. Some conclusions to be drawn: A positive linear association between more bathrooms and increased housing prices, but with such high variance among individual bathroom counts that the trend will likely have a weak correlation.
+#The Wiki's second page includes plots of the KDE estimators. Some conclusions to be drawn: A positive linear association between more bathrooms and increased housing prices, but with such high variance among individual bathroom counts that the trend will likely have a weak correlation. The correlation seemed obvious, though the high degree of variance was surprising. 
+
+#Floor Area and price appear to have a positive correlation, which shouldn't be especially surprising. 
+
+#
 
 
 
