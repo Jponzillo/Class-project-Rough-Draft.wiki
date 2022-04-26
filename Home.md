@@ -14,7 +14,9 @@ df = pd.read_csv('./Perth Data.csv')
 
 df=df.dropna()
 new_df = df[['PRICE', 'LAND_AREA', 'FLOOR_AREA','BUILD_YEAR','NEW_DATE_SOLD', 'POSTCODE', 'NEAREST_STN_DIST', 'BEDROOMS', 'BATHROOMS', 'GARAGE', 'CBD_DIST', 'NEAREST_SCH_RANK']]
+
 corrM=new_df.corr()
+
 sns.heatmap(corrM)
 
 #We can see that in the heat map pictured that there exist the strongest (albeit likely highly inter correlated and spurious) correlations between 
