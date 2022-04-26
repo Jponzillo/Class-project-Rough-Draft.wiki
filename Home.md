@@ -42,6 +42,8 @@ the price and the distance to the central business district (CBD_DIST) Floor Are
 
 #The Central business district appears to have a weak exponential decay in pricing, with further distances to the business district resulting in decreased prices. This is relatively unsurprising, though I would like to run an exponential fit to determine the extent that the model succeeds. 
 
+#New Houses seem to be cheaper than older ones, however the correlation appears to be made less helpful by virtue of the extreme deviation. I suspect that
+
 
 
 
