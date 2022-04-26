@@ -40,7 +40,7 @@ the price and the distance to the central business district (CBD_DIST) Floor Are
 
 #Floor Area and price appear to have a positive correlation, which shouldn't be especially surprising. 
 
-# The Central business district appears to have a weak exponential decay in pricing, with further distances to the business district resulting in decreased prices. This is relatively unsurprising, though I would like to run an exponential fit to determine the extent that the model succeeds. 
+#The Central business district appears to have a weak exponential decay in pricing, with further distances to the business district resulting in decreased prices. This is relatively unsurprising, though I would like to run an exponential fit to determine the extent that the model succeeds. 
 
 
 
