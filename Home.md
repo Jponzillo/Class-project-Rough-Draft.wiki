@@ -58,3 +58,14 @@ sns.lineplot(data=df_agg, x='POSTCODE', y= 'Ratio')
 #The graph of coefficients of variance, though not necessarily being akin to high variance with values exceeding CV= 1, still sees relatively high CV's, especially with small sample sizes within postal codes. 
 
 
+
+#The Below Code was used to upload perth data into collab: 
+
+import re
+import pandas as pd
+import numpy as np
+import seaborn as sns
+from datetime import datetime
+from sklearn import preprocessing
+from google.colab import files
+files.upload()
