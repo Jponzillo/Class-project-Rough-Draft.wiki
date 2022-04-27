@@ -47,6 +47,14 @@ the price and the distance to the central business district (CBD_DIST) Floor Are
 #The Date sold lineplot does appear to be linear in orientation, but the actual predictive power via a linear model seems limited 
 
 
+#For Aggregate plotting we did the following to illustrate problems that may arise from conclusions with the data.
 
+new_df = df[['PRICE', 'LAND_AREA', 'FLOOR_AREA','BUILD_YEAR','DATE_SOLD', 'POSTCODE', 'NEAREST_STN_DIST', 'BEDROOMS', 'BATHROOMS', 'GARAGE', 'CBD_DIST', 'NEAREST_SCH_RANK']]
+new_df.dropna()
+df_agg = new_df.groupby('POSTCODE')['PRICE'].describe()
+df_agg['Ratio']=df_agg['std']/df_agg['mean']
+sns.lineplot(data=df_agg, x='POSTCODE', y= 'Ratio')
+
+#The graph of coefficients of variance, though not necessarily being akin to high variance with values exceeding CV= 1, still sees relatively high CV's, especially with small sample sizes within postal codes. 
 
 
