@@ -49,7 +49,7 @@ the price and the distance to the central business district (CBD_DIST) Floor Are
 
 #For Aggregate plotting we did the following to illustrate problems that may arise from conclusions with the data.
 
-new_df = df[['PRICE', 'LAND_AREA', 'FLOOR_AREA','BUILD_YEAR','DATE_SOLD', 'POSTCODE', 'NEAREST_STN_DIST', 'BEDROOMS', 'BATHROOMS', 'GARAGE', 'CBD_DIST', 'NEAREST_SCH_RANK']]
+new_df = df [ [ 'PRICE', 'LAND_AREA', 'FLOOR_AREA','BUILD_YEAR','DATE_SOLD', 'POSTCODE', 'NEAREST_STN_DIST', 'BEDROOMS', 'BATHROOMS', 'GARAGE', 'CBD_DIST', 'NEAREST_SCH_RANK' ] ]
 
 new_df.dropna()
 
