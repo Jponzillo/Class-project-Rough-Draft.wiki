@@ -50,9 +50,13 @@ the price and the distance to the central business district (CBD_DIST) Floor Are
 #For Aggregate plotting we did the following to illustrate problems that may arise from conclusions with the data.
 
 new_df = df[['PRICE', 'LAND_AREA', 'FLOOR_AREA','BUILD_YEAR','DATE_SOLD', 'POSTCODE', 'NEAREST_STN_DIST', 'BEDROOMS', 'BATHROOMS', 'GARAGE', 'CBD_DIST', 'NEAREST_SCH_RANK']]
+
 new_df.dropna()
+
 df_agg = new_df.groupby('POSTCODE')['PRICE'].describe()
+
 df_agg['Ratio']=df_agg['std']/df_agg['mean']
+
 sns.lineplot(data=df_agg, x='POSTCODE', y= 'Ratio')
 
 #The graph of coefficients of variance, though not necessarily being akin to high variance with values exceeding CV= 1, still sees relatively high CV's, especially with small sample sizes within postal codes. 
@@ -62,10 +66,17 @@ sns.lineplot(data=df_agg, x='POSTCODE', y= 'Ratio')
 #The Below Code was used to upload perth data into collab: 
 
 import re
+
 import pandas as pd
+
 import numpy as np
+
 import seaborn as sns
+
 from datetime import datetime
+
 from sklearn import preprocessing
+
 from google.colab import files
+
 files.upload()
